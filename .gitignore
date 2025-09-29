@@ -1,0 +1,3 @@
+venv/       # Ignore the virtual environment folder (Python dependencies)
+__pycache__/  # Ignore Python cache files (compiled .pyc files)
+.env        # Ignore environment variable files (usually contain secrets like API keys)
